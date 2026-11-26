@@ -1,9 +1,10 @@
-from time import sleep
 from random import randint
-import keyboard
-from Controlls import Controlls, Difficulty
+from time import sleep
+
 from Collisions import Collision, SuicidePrevention
+from Controlls import Controlls, Difficulty
 from Screen import *
+
 RED = '\033[91m'
 GREEN = '\033[92m'
 BLUE = '\033[94m'
